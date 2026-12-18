@@ -1,0 +1,6 @@
+{
+  "name": "সম্পদ হিসাব",
+  "description": "দোকান ভাড়া ও জমির সম্পদের পূর্ণাঙ্গ হিসাব রাখার অ্যাপ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

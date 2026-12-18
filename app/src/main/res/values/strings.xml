@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">সম্পদ হিসাব</string>
+    <string name="tab_shops">দোকানী</string>
+    <string name="tab_land">জমিন</string>
+    <string name="tab_home">হোম</string>
+
+    <string name="home_title">সম্পদ ও আয়ের সারসংক্ষেপ</string>
+    <string name="home_subtitle">আপনার দোকান ভাড়া ও জমির পূর্ণাঙ্গ হিসাব</string>
+    <string name="add_shop">নতুন দোকান</string>
+    <string name="add_land">নতুন জমিন</string>
+    <string name="edit">সম্পাদনা</string>
+    <string name="delete">মুছুন</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="confirm_delete">নিশ্চিত করুন</string>
+    <string name="select_photo">ছবি যোগ করুন</string>
+    <string name="change_photo">ছবি পরিবর্তন</string>
+    <string name="remove_photo">ছবি সরান</string>
+    <string name="search_shops_hint">ভাড়াটিয়া বা দোকানের নাম খুঁজুন...</string>
+    <string name="search_lands_hint">জমির নাম বা অবস্থান খুঁজুন...</string>
+</resources>
